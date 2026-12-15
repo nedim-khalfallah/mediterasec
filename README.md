@@ -1,6 +1,6 @@
 # MediteraSec
 
-Website for **MediteraSec** and its product **Pulse**, a hybrid intrusion detection and prevention system for small and medium businesses. Live at **[mediterasec.vercel.app](https://mediterasec.vercel.app)**.
+Website for **MediteraSec** and its product **Pulse**, a hybrid intrusion detection and prevention system for small and medium businesses. Live at **[mediterasec.com](https://mediterasec.com)**.
 
 ![Pulse dashboard preview](public/dashboard-preview.png)
 
